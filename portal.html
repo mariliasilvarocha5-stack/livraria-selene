@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livraria</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Livraria Selene - Onde as hitórias viram realidade</p>
+    <h1>Bem vinda de volta {{NOME}}!</h1>
+    
+    <section class="resumo">
+      <div class="indicador">Total de Emprestimos<strong>{{MEDIA}}</strong></div>
+      <div class="indicador">Total de Livros Lidos<strong>{{TOTAL}}</strong></div>
+    </section>
+    <h2>Biblioteca do seus livros</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Seus Livros</th><th>Empréstimos</th><th>datas</th><th>Devolução</th></tr></thead>
+        <tbody>{{DISCIPLINAS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,197 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Marilia",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "O Alienista",
+                "emprestimo": 6,
+                "datas": "10/12/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Dom Quixote",
+                "emprestimo": 2,
+                "datas": "23/11/2026",
+                "devolucao": 3
+            },
+            {
+                "nome": "Dom Casmurro",
+                "emprestimo": 4,
+                "datas": "13/11/2026",
+                "devolucao": 1
+            },
+            {
+                "nome": "Hora da Estrela",
+                "emprestimo": 3,
+                "datas": "11/09/2026",
+                "devolucao": 1
+            },
+            {
+               "nome": "Orgulho e Preconceito",
+                "emprestimo": 7,
+                "datas": "07/12/2025",
+                "devolucao": 7
+            },
+            {
+                "nome": "Memórias Póstumas",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Paciente Silenciosa",
+                "emprestimo": 4,
+                "datas": "13/11/2026",
+                "devolucao": 1
+            },
+            {
+                "nome": "Assim como nos Filmes",
+                "emprestimo": 4,
+                "datas": "13/11/2026",
+                "devolucao": 1
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Grazy",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Amor e Gelato",
+                "emprestimo": 6,
+                "datas": "10/12/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Orgulho e Preconceito",
+                "emprestimo": 2,
+                "datas": "23/11/2026",
+                "devolucao": 3
+            },
+            {
+                "nome": "Paciente Silenciosa",
+                "emprestimo": 4,
+                "datas": "13/11/2026",
+                "devolucao": 1
+            },
+            {
+                "nome": "Noites Brancas",
+                "emprestimo": 3,
+                "datas": "11/09/2026",
+                "devolucao": 1
+            },
+            {
+               "nome": "Helena",
+                "emprestimo": 7,
+                "datas": "07/12/2025",
+                "devolucao": 7
+            },
+            {
+                "nome": "A Seleção",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "A Elite",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "A Bela e a Fera",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Extraordinario",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Leitura de Verão",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Gaby",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Amor e Gelato",
+                "emprestimo": 6,
+                "datas": "10/12/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Orgulho e Preconceito",
+                "emprestimo": 2,
+                "datas": "23/11/2026",
+                "devolucao": 3
+            },
+            {
+                "nome": "Paciente Silenciosa",
+                "emprestimo": 4,
+                "datas": "13/11/2026",
+                "devolucao": 1
+            },
+            {
+                "nome": "Noites Brancas",
+                "emprestimo": 3,
+                "datas": "11/09/2026",
+                "devolucao": 1
+            },
+            {
+               "nome": "Helena",
+                "emprestimo": 7,
+                "datas": "07/12/2025",
+                "devolucao": 7
+            },
+            {
+                "nome": "A Seleção",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "A Elite",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "A Bela e a Fera",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Extraordinario",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            },
+            {
+                "nome": "Leitura de Verão",
+                "emprestimo": 5,
+                "datas": "22/06/2026",
+                "devolucao": 2
+            }
+        ]
+    }
+]
